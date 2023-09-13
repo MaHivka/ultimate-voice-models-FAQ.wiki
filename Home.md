@@ -1,4 +1,4 @@
-# Главная страница справочника по RVC / UVR / Voice-changer
+# Справочник по RVC / UVR / Voice-changer
 
 <br>
 <p align=right>
