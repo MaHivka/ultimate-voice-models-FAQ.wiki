@@ -127,6 +127,37 @@ RVC - это ИИ для замены вокала и создания собс�
 12. Все ваши файлы будут в папках `weights` и `logs`
 <br>
 
+#### Настройки
+
+##### Первого шага:
+1. `Enter the experiment name` - название вашей модели
+2. `Target sample rate` - требуемая частота дискретизации (оставляем на 40к)
+3. `Whether the model has pitch guidance` - регулировка высоты тона (оставляем по умолчанию)
+4. `Version` - версия (лучше вторую)
+5. `Number of CPU processes...` - кол-во потоков, которое будет задействованно при обучении (оставляем по умолчанию)
+
+##### Второго шага:
+
+###### шаг A:
+1. `Enter the path of the training folder` - полный путь к датасету
+2. `Please specify the speaker/singer ID` - идентификатор диктора/певца (оставляем по умолчанию)
+
+###### шаг B:
+1. `Enter the GPU index(es)...` - ID видеокарт, которые будут обучать модель (отделять при помощи '-', пример: 0-1)  
+`GPU Information` - ID карты и ее название
+2. `Select the pitch extraction algorithm...` - алгоритм извлечения высоты (лучше magio-crepe/rmvpe)
+
+##### Третьего шага:
+1. `Save frequency` - кол-во эпох для сохранения (пример: 5 - кажадя пятая эпоха будет сохранена)
+2. `Total training epochs` - кол-во эпох, при котором завершится обучение (больше 700 не советую)
+3. `Batch size per GPU` - ?
+4. `Whether to save only the latest...` - ?
+5. `Cache all training sets to GPU memory...` - кэширование датасета (если датасет маленький (менее 10 мин) ставьте)
+6. `Save a small final model...` - ?
+7. `Load pre-trained base model G path` - ? (советую не трогать)
+8. `Load pre-trained base model D path` - ? (советую не трогать)
+9. `Enter the GPU index(es)...` - ID видеокарт, которые будут обучать модель (отделять при помощи '-', пример: 0-1)
+<br>
 
 #### Кратко о tensorboard
 
