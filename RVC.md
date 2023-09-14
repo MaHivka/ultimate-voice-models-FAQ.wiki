@@ -20,7 +20,7 @@ RVC - это ИИ для замены вокала и создания собс�
 ### Процесс установки RVC:
 
 1. Установите одну из этих версий RVC:
-   * [RVC без возомжности тренировки](https://huggingface.co/MangioRVC/Mangio-RVC-Huggingface/resolve/main/Mangio-RVC-v23.7.0_INFER.7z)
+   * [RVC без возможности тренировки](https://huggingface.co/MangioRVC/Mangio-RVC-Huggingface/resolve/main/Mangio-RVC-v23.7.0_INFER.7z)
    * [RVC с возможностью тренировки](https://huggingface.co/MangioRVC/Mangio-RVC-Huggingface/resolve/main/Mangio-RVC-v23.7.0_INFER_TRAIN.7z)
    * [bat для загрузки Applio-RVC-Fork](https://github.com/IAHispano/Applio-RVC-Fork/raw/main/go-applio-manager.bat)
 2. После загрузки архива распакуйте его по пути, который не содержит пробелы и русские символы
