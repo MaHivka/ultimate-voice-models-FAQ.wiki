@@ -150,12 +150,12 @@ RVC - это ИИ для замены вокала и создания собс�
 ##### Третьего шага:
 1. `Save frequency` - кол-во эпох для сохранения (пример: 5 - кажадя пятая эпоха будет сохранена)
 2. `Total training epochs` - кол-во эпох, при котором завершится обучение (больше 700 не советую)
-3. `Batch size per GPU` - ?
-4. `Whether to save only the latest...` - ?
-5. `Cache all training sets to GPU memory...` - кэширование датасета (если датасет маленький (менее 10 мин) ставьте)
-6. `Save a small final model...` - ?
-7. `Load pre-trained base model G path` - ? (советую не трогать)
-8. `Load pre-trained base model D path` - ? (советую не трогать)
+3. `Batch size per GPU` - зависит от доступной видеопамяти gpu
+4. `Whether to save only the latest...` - держите это включенным, чтобы у вас не закончилось место
+5. `Cache all training sets to GPU...` - кэширование датасета (если датасет маленький (менее 10 мин) ставьте)
+6. `Save a small final model...` - сохранит пригодную для использования модель для каждого сохранения
+7. `Load pre-trained base model G path` - советую не трогать
+8. `Load pre-trained base model D path` - советую не трогать
 9. `Enter the GPU index(es)...` - ID видеокарт, которые будут обучать модель (отделять при помощи '-', пример: 0-1)
 <br>
 
