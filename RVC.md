@@ -145,7 +145,7 @@ RVC - это ИИ для замены вокала и создания собс�
 ###### шаг B:
 1. `Enter the GPU index(es)...` - ID видеокарт, которые будут обучать модель (отделять при помощи '-', пример: 0-1)  
 `GPU Information` - ID карты и ее название
-2. `Select the pitch extraction algorithm...` - алгоритм извлечения высоты (лучше magio-crepe/rmvpe)
+2. `Select the pitch extraction algorithm...` - алгоритм извлечения высоты (лучше mangio-crepe/rmvpe)
 
 ##### Третьего шага:
 1. `Save frequency` - кол-во эпох для сохранения (пример: 5 - кажадя пятая эпоха будет сохранена)
