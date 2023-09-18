@@ -47,21 +47,36 @@
 
 ### Универсальные настройки (честно, не знаю насколько)
 
+Если в таблице вы видете ✅, то вы должны в первую очередь экспортировать модель в ONNX!
+
 #### NVIDIA
-| Видеокарта | F0 Det | CHUNK | EXTRA |
-| ---------- | ------ | ----- | ----- |
-| GTX 1660S  | rmvpe  | 192   | 8-16k |
-| RTX 2060S  | rmvpe  | 192   | 8-16k |
-| RTX 3060   | rmvpe  | 192   | 8-16k |
-| RTX 4060   | rmvpe  | 192   | 8-16k |
+
+| Видеокарта | F0 Det | CHUNK | EXTRA | ONNX  |
+| ---------- | ------ | ----- | ----- | ----- |
+| GTX 1660S  | rmvpe  | 192   | 8-16k | :x:   |
+| RTX 2060S  | rmvpe  | 192   | 8-16k | :x:   |
+| RTX 3060   | rmvpe  | 192   | 8-16k | :x:   |
+| RTX 4060   | rmvpe  | 192   | 8-16k | :x:   |
+<br>
+
 
 #### AMD
-| Видеокарта  | F0 Det      | CHUNK | EXTRA |
-| ----------- | ----------- | ----- | ----- |
-| RX 480      | rmvpe_onnx  | 192   | 8-16k |
-| RX 580-6600 | rmvpe_onnx  | 192   | 8-16k |
 
-<br><br>
+| Видеокарта  | F0 Det      | CHUNK | EXTRA | ONNX               |
+| ----------- | ----------- | ----- | ----- | ------------------ |
+| RX 480      | rmvpe_onnx  | 192   | 8-16k | :white_check_mark: |
+| RX 580-6600 | rmvpe_onnx  | 192   | 8-16k | :white_check_mark: |
+<br>
+
+
+#### Mac
+
+| Устройство     | F0 Det                   | CHUNK | EXTRA | ONNX               |
+| -------------- | ------------------------ | ----- | ----- | ------------------ |
+| MacBook Pro M1 | rmvpe\_onnx/creepe\_tiny | 192   | 8-16k | :white_check_mark: |
+| MacBock Pro M2 | rmvpe\_onnx/creepe\_tiny | 192   | 8-16k | :white_check_mark: |
+
+<br>
  
 ## Доп. информация
 
