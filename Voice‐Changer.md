@@ -47,13 +47,13 @@
 
 ### Универсальные настройки (честно, не знаю насколько)
 
-Если в таблице вы видете ✅, то вы должны в первую очередь экспортировать модель в ONNX!
+Если в столбце ONNX вы видете ✅, то в первую очередь вы должны экспортировать модель в ONNX!
 
 #### NVIDIA
 
 | Видеокарта | F0 Det | CHUNK | EXTRA | ONNX  |
 | ---------- | ------ | ----- | ----- | ----- |
-| GTX 1050   | crepe | 320 | 4096 | :x: |
+| GTX 1050   | crepe  | 320   | 4096  | :x:   |
 | GTX 1660S  | rmvpe  | 192   | 8-16k | :x:   |
 | RTX 2060S  | rmvpe  | 192   | 8-16k | :x:   |
 | RTX 3060   | rmvpe  | 192   | 8-16k | :x:   |
@@ -74,8 +74,8 @@
 
 | Устройство     | F0 Det                   | CHUNK | EXTRA | ONNX               |
 | -------------- | ------------------------ | ----- | ----- | ------------------ |
-| MacBook Pro M1 | rmvpe\_onnx/creepe\_tiny | 192   | 8-16k | :white_check_mark: |
-| MacBock Pro M2 | rmvpe\_onnx/creepe\_tiny | 192   | 8-16k | :white_check_mark: |
+| MacBook Pro M1 | rmvpe\_onnx/crepe\_tiny  | 192   | 8-16k | :white_check_mark: |
+| MacBock Pro M2 | rmvpe\_onnx/crepe\_tiny  | 192   | 8-16k | :white_check_mark: |
 
 <br>
  
