@@ -1,7 +1,7 @@
 # UVR
 
 [UVR (Ultimate Vocal Remover)](https://github.com/Anjok07/ultimatevocalremovergui) - ИИ для разделения вокала и инструментала, использующий глубокое обучение.
-<br>
+<br><br>
 
 
 ## Установка
