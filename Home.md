@@ -15,12 +15,26 @@
 * [FAQ по Voice-Changer](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Voice%E2%80%90Changer%E2%80%90FAQ)
 <br>
 
+
 ## Описание
 
-<br>
+Этот справочник был написал для более структурированного понимания RVC / UVR / Voice-Changer, для сбора ошибок, которые могут возникнуть во время использования этих ИИ, а также путей их решения.
+<br><br>
 
 ## Доп. информация
 
 <br>
-Дата последнего обновления: 15.09.2023 (ДД.ММ.ГГГГ)
+Дата последнего обновления: 21.09.2023 (ДД.ММ.ГГГГ)
+<br><br>
+
+Wiki составили: 
+* [AlexeyArtemev](https://github.com/AlexeyArtemev)
+* [Blackcat76iT](https://github.com/Blackcat76iT)
+* [MaHivka](https://github.com/MaHivka)
+* [redoverflow](https://github.com/redoverflow)
+* Электроебан
+<br><br>
+
+Лицензия: [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)  
+<img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png">
 <br><br>
