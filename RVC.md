@@ -47,7 +47,7 @@
 * Указание файла для обработки:
    * `Add audio's name to...` - Полный путь к вокалу (приоритетнее чем `Auto detect audio`)
    * `Auto detect audio` - Выбор вокала через выпадающий список (требуется разместить файл в директории RVC/audios/)
-* Указание `.index`:
+* Указание index файла:
    * `Path to the feature...` - Полный путь к index файлу (приоритетнее чем `Path to your added.index`)
    * `Path to your added.index` - Выбор .index через выпадающий список (выбирается автоматом, если путь к нему такой: logs/<название_модели>/added.index)
 * `Search feature ratio` - Ниже значение - лучше, но не стоит делать слишком низким
