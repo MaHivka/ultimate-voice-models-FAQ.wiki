@@ -1,12 +1,12 @@
 # Voice-Changer-Перевод
 
-Voice-Changer-Перевод - это перевод [гайда](https://github.com/YunaOneeChan/Voice-Changer-Settings#tldr-there-are-no-perfect-settings) от [YunaOneeChan](https://github.com/YunaOneeChan).
+Voice-Changer-Перевод - это перевод [гайда](https://github.com/RavenCutie21/Voice-Changer-Settings#tldr-there-are-no-perfect-settings) от [RavenCutie21](https://github.com/RavenCutie21).
 
 Большое спасибо [Raven](https://discord.com/users/824922747423031359) (Discord: @ravencutie21) за предоставление разрешения на перевод и распространение перевода!
 <br><br>
 
 
-# Руководство по [W-Okada's RealTimeVoiceChangerClient](https://github.com/w-okada/voice-changer/blob/master/README_en.md) и обзор его настроек
+# Руководство по [Voice-Changer от W-Okada ](https://github.com/w-okada/voice-changer/blob/master/README_en.md) и обзор его настроек
 
 Данное руководство написано: [Raven](https://discord.com/users/824922747423031359)  
 Любой МОЖЕТ написать мне в DM, щелкнув мое имя, чтобы получить прямую ссылку на мою учетную запись Discord;  
@@ -466,7 +466,7 @@ https://github.com/YunaOneeChan/Sounding-Good-With-APO
 
 <br>
 
-Дата последнего обновления: 22.09.2023 (ДД.ММ.ГГГГ)<br>
+Дата последнего обновления: 30.09.2023 (ДД.ММ.ГГГГ)<br>
 Повторюсь, но все же, огромное спасибо [Raven](https://discord.com/users/824922747423031359) (Discord: @ravencutie21) за предоставление разрешения на перевод и распространение перевода!
 
 <br><br>
