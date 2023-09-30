@@ -40,8 +40,6 @@ Voice-Changer-Перевод - это перевод [руководства](ht
 * `CHUNK`: 96
 * `EXTRA`: 16384
 
-<!-- client audio, sonar mic, line 1, sonar chat, 0.1gain for monitor, advanced REST, 0.2-0. 8, 300 truncate, off silencefront, 0.5 protect, low RVC qual, skip passthru confirm no, with audiodg.exe stuff in its own section, my audio peaks at -12db, below are what I recommend for everyone else. -->
-
 <br>
 
 **Внимание!** Автор говорит о своих настройках, поэтому у вас они могут не работать!
