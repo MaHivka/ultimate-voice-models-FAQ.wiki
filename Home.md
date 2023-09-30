@@ -28,16 +28,7 @@
 Дата последнего обновления: 30.09.2023 (ДД.ММ.ГГГГ)
 <br><br>
 
-Wiki составили: 
-* [AlexeyArtemev](https://github.com/AlexeyArtemev)
-* [Blackcat76iT](https://github.com/Blackcat76iT)
-* [MaHivka](https://github.com/MaHivka)
-* [redoverflow](https://github.com/redoverflow)
-* Электроебан
-
-Большое спасибо:
-* [RavenCutie21](https://github.com/RavenCutie21) за предоставление разрешения на перевод гайда для voice-changer
-<br><br>
+Wiki составили: [Copyrights](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Copyrights)
 
 Лицензия: [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)  
 <img src="https://licensebuttons.net/l/by-nc-sa/4.0/88x31.png">
