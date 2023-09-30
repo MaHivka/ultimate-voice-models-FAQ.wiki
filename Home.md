@@ -36,7 +36,7 @@ Wiki составили:
 * Электроебан
 
 Большое спасибо:
-* [YunaOneeChan](https://github.com/YunaOneeChan) за предоставление разрешения на перевод гайда для voice-changer
+* [RavenCutie21](https://github.com/RavenCutie21) за предоставление разрешения на перевод гайда для voice-changer
 <br><br>
 
 Лицензия: [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/)  
