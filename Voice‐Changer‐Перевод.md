@@ -28,11 +28,80 @@ Voice-Changer-Перевод - это перевод [руководства](ht
 <br>
 
 
+## Быстрая установка
+
+* NVIDIA / CPU - [Version 14 gpu-cuda](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.14.zip) или [Version 13 gpu-cuda](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.13.zip)
+* AMD / INTEL ARC - [Version 14 directml](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.14.zip) или [Version 13 directml](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.13.zip)
+* MAC (MAC на основе Intel НЕ РАБОТАЮТ!) - [Version 14 Mac](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.14.zip) or [Version 13 Mac](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.13.zip)
+* [Новая ссылка на Colab](https://colab.research.google.com/github/hinabl/voice-changer-colab/blob/master/Hina_Modified_Realtime_Voice_Changer_on_Colab.ipynb)
+<br>
+
+
+## Виртуальные кабели
+
+
+### Windows
+
+* [VAC (Virtual-Audio-Cable от Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - этот виртуальный кабель на входе и выходе называется Line 1
+* [VB Audio Virtual Cable](https://vb-audio.com/Cable/) - этот виртуальный кабель является озвученным, вход называется VB Cable Output, а выход - Input.
+
+
+### MAC
+
+* [Blackhole Virtual Audio Cable](https://existential.audio/blackhole/)
+* [Voicemeeter](https://vb-audio.com/Cable/)
+<br>
+
+
 ## Настройки
 
 После прочтения этого оглавления подстраивайте все под себя.
+<br><br>
+
+
+### Известные настройки под большинство видеокарт
+
+⚠ Если то, что указано в списке, не дает четкого звука, перейдите к следующему по величине значению chunk, например: 96 ➡️ 112 ➡️ 128 и т.д.
+<br><br>
+
+
+#### AMD
+
+**⚠ Если у вас 8гб+ VRAM, то ставьте RMVPE_ONNX, иначе CREPE\_TINY**
+
+| Серия видеокарт | CHUNK | EXTRA | ONNX               |
+| --------------- | ----- | ----- | ------------------ |
+| 560             | 256+  | 8192  | :white_check_mark: |
+| 570             | 192+  | 8192  | :white_check_mark: |
+| 580             | 192+  | 8192  | :white_check_mark: |
+| 5xxx XT         | 192+  | 8192  | :white_check_mark: |
+| 6xxx XT         | 128+  | 16384 | :white_check_mark: |
+| 7xxx XT         | 112+  | 16384 | :white_check_mark: |
+
+> Варианты, не относящиеся к XT, либо такие же, либо на 1 чанк больше  
+> XTX должен быть таким же или на 1 значение чанка меньше
 <br>
 
+
+#### NVIDIA
+
+**⚠ Если у вас 8гб+ VRAM, то ставьте RMVPE, иначе CREPE\_TINY**
+
+| Серия карт | CHUNK | EXTRA | ONNX |
+|----------- | ----- | ----- | ---- |
+| 40xx       | 80+   | 16384 | :x:  |
+| 30xx       | 96+   | 16384 | :x:  |
+| 20xx       | 112+  | 8192  | :x:  |
+| 16xx       | 128+  | 8192  | :x:  |
+| 10xx       | 128+  | 8192  | :x:  |
+
+**⚠ Для видеокарт NVIDIA с 4гб VRAM**
+* CHUNK: 192+
+* EXTRA: 8192
+<br>
+
+
+**⚠ Карты для ноутбуков относятся к предыдущему поколению, например, если у вас ноутбук 30-й серии,<br>⚠ то используйте 20-ю серию в качестве ориентира в таблице выше**
 
 ### Мои настройки на RTX 3070 следующие: 
 
