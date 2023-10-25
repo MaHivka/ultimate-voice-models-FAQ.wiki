@@ -21,6 +21,7 @@
 1. Установите версию программы под вашу видеокарту:
    * [Для Nvidia](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.13.zip)
    * [Для AMD/Intel](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.13.zip)
+<br>
 
 
 ### Виртуальные кабели
@@ -29,12 +30,14 @@
 #### Windows
 
 * [VAC (Virtual-Audio-Cable от Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - этот виртуальный кабель на входе и выходе называется Line 1
+<br>
 
 
 #### MAC
 
 * [Blackhole Virtual Audio Cable](https://existential.audio/blackhole/)
 * [Voicemeeter](https://vb-audio.com/Cable/)
+<br>
 
 
 ## Настройки
