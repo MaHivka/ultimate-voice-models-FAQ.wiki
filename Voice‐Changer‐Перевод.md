@@ -43,7 +43,6 @@ Voice-Changer-Перевод - это перевод [руководства](ht
 ### Windows
 
 * [VAC (Virtual-Audio-Cable от Muzychenko)](https://software.muzychenko.net/freeware/vac470lite.zip) - этот виртуальный кабель на входе и выходе называется Line 1
-* [VB Audio Virtual Cable](https://vb-audio.com/Cable/) - этот виртуальный кабель является озвученным, вход называется VB Cable Output, а выход - Input.
 
 
 ### MAC
