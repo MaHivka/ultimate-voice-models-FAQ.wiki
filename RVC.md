@@ -204,7 +204,7 @@ tensorboard - инструмент, предназначенный для тог
 <br>
 
 <details>
-  <summary>Подробный вариант:</summary>
+  <summary>Подробный вариант</summary>
   <div>
     <br>
     <p>
