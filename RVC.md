@@ -227,7 +227,7 @@ tensorboard - инструмент, предназначенный для тог
     </p>
     <br>
     <p>
-      Информация взята из [гайда](https://rentry.org/RVC_making-models) от [LUSBERT](https://discord.com/users/917711764571951144)
+      Информация взята из <a href="https://rentry.org/RVC_making-models">гайда</a> от <a href="https://discord.com/users/917711764571951144">LUSBERT</a>
     </p>
   </div>
 </details>
