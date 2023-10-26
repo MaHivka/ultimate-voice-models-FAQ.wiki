@@ -1,10 +1,6 @@
 # Voice-Changer
 [Voice-Changer (от w-okada)](https://github.com/w-okada/voice-changer) - это ИИ для изменения голоса в реальном времени.
 
-<p align=right><b>Внимание!</b> Эта ИИ может выдавать ОЧЕНЬ большое кол-во ошибок и их видов,<br>
-есть некоторые проблемы с видеокартами от AMD/Intel.</p>
-<br>
-
 
 ## Установка
 
