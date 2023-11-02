@@ -83,6 +83,7 @@
 
 | Видеокарта  | F0 Det      | CHUNK | EXTRA | ONNX               |
 | ----------- | ----------- | ----- | ----- | ------------------ |
+| Vega 8      | rmvpe_onnx  | 256  | 4-8k  | :white_check_mark: |
 | RX 480      | rmvpe_onnx  | 192   | 8-16k | :white_check_mark: |
 | RX 580-6600 | rmvpe_onnx  | 192   | 8-16k | :white_check_mark: |
 <br>
