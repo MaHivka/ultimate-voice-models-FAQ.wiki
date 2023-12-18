@@ -30,9 +30,9 @@ Voice-Changer-Перевод - это перевод [руководства](ht
 
 ## Быстрая установка
 
-* NVIDIA / CPU - [Version 14 gpu-cuda](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.14.zip) или [Version 13 gpu-cuda](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.13.zip)
-* AMD / INTEL ARC - [Version 14 directml](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.14.zip) или [Version 13 directml](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.13.zip)
-* MAC (MAC на основе Intel НЕ РАБОТАЮТ!) - [Version 14 Mac](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.14.zip) or [Version 13 Mac](https://huggingface.co/wok000/vcclient000/blob/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.13.zip)
+* NVIDIA / CPU - [Version 17b gpu-cuda](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.17b.zip?download=true)
+* AMD / INTEL ARC - [Version 17b directml](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.17b.zip?download=true)
+* MAC (MAC на основе Intel НЕ РАБОТАЮТ!) - [Version 17b Mac](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_mac_onnxcpu-nocuda_v.1.5.3.17b.zip?download=true)
 * [Новая ссылка на Colab](https://colab.research.google.com/github/hinabl/voice-changer-colab/blob/master/Hina_Modified_Realtime_Voice_Changer_on_Colab.ipynb)
 <br>
 
