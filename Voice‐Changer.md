@@ -17,9 +17,9 @@
 
 1. Установите версию программы под вашу видеокарту и процессор:
    * [Для Nvidia](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.15.zip?download=true) (если у вас древний процессор)
-   * [Для Nvidia](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.17.zip?download=true) (если у вас хороший процессор)
+   * [Для Nvidia](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxgpu-cuda_v.1.5.3.17b.zip?download=true) (если у вас хороший процессор)
    * [Для AMD/Intel](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.15.zip?download=true) (если у вас древний процессор)
-   * [Для AMD/Intel](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.17.zip?download=true) (если у вас хороший процессор)
+   * [Для AMD/Intel](https://huggingface.co/wok000/vcclient000/resolve/main/MMVCServerSIO_win_onnxdirectML-cuda_v.1.5.3.17b.zip?download=true) (если у вас хороший процессор)
 <br>
 
 
