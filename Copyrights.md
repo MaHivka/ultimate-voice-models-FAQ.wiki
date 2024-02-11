@@ -5,7 +5,7 @@
 * [AlexeyArtemev](https://github.com/AlexeyArtemev)
 * [Blackcat76iT](https://github.com/Blackcat76iT)
 * [MaHivka](https://github.com/MaHivka)
-* [redoverflow](https://github.com/redoverflow)
+* [miaaaa0a](https://github.com/miaaaa0a)
 * Электроебан
 <br>
 
@@ -16,5 +16,5 @@
 ## Доп. информация
 
 <br>
-Дата последнего обновления: 30.09.2023 (ДД.ММ.ГГГГ)
+Дата последнего обновления: 11.02.2024 (ДД.ММ.ГГГГ)
 <br><br>
