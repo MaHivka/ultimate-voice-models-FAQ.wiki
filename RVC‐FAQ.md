@@ -1,4 +1,4 @@
-# FAQ по RVC, Mangio RVC
+# FAQ по RVC
 
 ЧаВО по [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI) - сборник частых ошибок, которые могут возникнуть при использовании данного ИИ.
 <br><br>
