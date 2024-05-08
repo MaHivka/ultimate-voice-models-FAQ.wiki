@@ -13,7 +13,7 @@
 * [Информация по UVR](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/UVR)
 * [Информация по Voice-Changer](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Voice%E2%80%90Changer)
 * [FAQ по Voice-Changer](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Voice%E2%80%90Changer%E2%80%90FAQ)
-* [Перевод гайда от Raven](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Voice%E2%80%90Changer%E2%80%90%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4) (Крайне подрообный гайд, который мы переводим)
+* [Перевод гайда от Raven](https://github.com/MaHivka/ultimate-voice-models-FAQ/wiki/Voice%E2%80%90Changer%E2%80%90%D0%9F%D0%B5%D1%80%D0%B5%D0%B2%D0%BE%D0%B4) (Крайне подробный гайд, который мы переводим)
 <br>
 
 
