@@ -3,7 +3,6 @@
 
 Данный репозиторий и Wiki был составлен:
 * [AlexeyArtemev](https://github.com/AlexeyArtemev)
-* [Blackcat76iT](https://github.com/Blackcat76iT)
 * [MaHivka](https://github.com/MaHivka)
 * [miaaaa0a](https://github.com/miaaaa0a)
 * Электроебан
